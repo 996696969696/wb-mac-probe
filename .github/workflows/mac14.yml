@@ -1,0 +1,9 @@
+name: mac14-probe
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: macos-14
+    steps:
+      - run: uname -a
+      - run: xcodebuild -version
